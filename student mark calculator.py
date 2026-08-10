@@ -15,7 +15,8 @@ elif average>=70:
     print("Grade B")
 elif average>=60:
     print("Grade D")
-
+else:
+    print("Grade E")
 # printing the result
 print("Name:",name)
 print("total marks:",total)
